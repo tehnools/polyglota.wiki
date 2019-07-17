@@ -2,8 +2,10 @@
 These are examples that you should follow  
 prefix = "/api/v1"  
 
+## Login Routes 
+
 ## User Routes 
-### GET: getUsers("/users") (Authenticated)  
+### GET: .get("/users") (Authenticated)  
 RESPONSE:  
   CODE: 200  
 ```
@@ -24,5 +26,33 @@ RESPONSE:
     },
   }
   ]
+```
+***
+### GET: .get("/users/:id") (Authenticated)  
+RESPONSE:  
+  CODE: 200
+```
+  {
+    id: 1,
+    name: "",
+    languages: {
+      toKnow: [],
+      know:  []
+  }
+```
+***
+
+
+### POST: .post("/users")  
+RESPONSE:  
+  CODE: 201
+```
+  {
+    id: 1,
+    name: "",
+    languages: {
+      toKnow: [],
+      know:  []
+  }
 ```
 ***
