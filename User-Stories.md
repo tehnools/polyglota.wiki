@@ -4,8 +4,8 @@
          I want to have a user with my profile details,  
    so I can sign up.
   
-2. As a User, I want to be able to delete my profile, so I can leave the app.
-  
+2. As a User, I want to be able to login, access the app.
+
 3. As a User, I want to add my profile details, so i can correct mistakes.
   
 4. As a User, I want to be able to add languages I know, so other users know my languages.
