@@ -2,8 +2,8 @@
 These are examples that you should follow  
 prefix = "/api/v1"  
 
-## User Routes (Authenticated)  
-GET: getUsers("/users")  
+## User Routes 
+###GET: getUsers("/users") (Authenticated)  
 RESPONSE:  
   CODE: 200  
 ```
