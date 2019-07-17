@@ -3,7 +3,7 @@ These are examples that you should follow
 prefix = "/api/v1"  
 
 ## User Routes 
-###GET: getUsers("/users") (Authenticated)  
+### GET: getUsers("/users") (Authenticated)  
 RESPONSE:  
   CODE: 200  
 ```
