@@ -1,11 +1,11 @@
 # Designed Routes for API calls
-These are examples that you should follow
-prefix = "/api/v1"\n
+These are examples that you should follow  
+prefix = "/api/v1"  
 
-## User Routes (Authenticated)\n
+## User Routes (Authenticated)  
 GET: getUsers("/users")
-RESPONSE:\n
-  CODE: 200 \n
+RESPONSE:  
+  CODE: 200  
 ```
   [
   {
