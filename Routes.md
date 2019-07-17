@@ -35,6 +35,7 @@ RESPONSE:
   {
     id: 1,
     name: "",
+    email: "",  // Make sure there is a join from profiles to users table
     languages: {
       toKnow: [],
       know:  []
