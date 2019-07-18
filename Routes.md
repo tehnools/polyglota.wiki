@@ -4,6 +4,22 @@ prefix = "/api/v1"
 
 ## Login Routes 
 
+### POST: .post("/login")  
+BODY:
+```
+ {
+    email: "",
+    password: ""
+  }
+```
+RESPONSE:  
+  CODE: 200
+```
+  {
+   auth: "ASDFASDFASDFASFDASFASFASDFAS"
+  }
+```
+***
 ## User Routes 
 ### GET: .get("/users") (Authenticated)  
 RESPONSE:  
