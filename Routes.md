@@ -21,6 +21,13 @@ RESPONSE:
    auth: "ASDFASDFASDFASFDASFASFASDFAS"
   }
 ```
+FAIL RESPONSE:  
+  CODE: 400
+```
+  {
+   code: 400, message: "Username or Password is Incorrect"
+  }
+```
 ***
 ## User Routes 
 ### GET: .get("/users") (Authenticated)  
