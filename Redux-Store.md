@@ -7,10 +7,11 @@ As agreed by group this will be the redux store
       code: 404,
       message: ""}    
   },
-  profile: {
+  user: {
     id: 1, // Int
     name: "Rahul", // String
     email: "email@email.com", //String
+    profileId: 99, 
     languages: {
       toKnow: [], // Object language
       know: [] // Object language
