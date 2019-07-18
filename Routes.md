@@ -1,6 +1,6 @@
 # Designed Routes for API calls
 These are examples that you should follow  
-prefix = "/api/v1"  
+### prefix = "/api/v1"  
 
 ### know || toKnow eg. ["Mandarin", "Japanese"]  
   
