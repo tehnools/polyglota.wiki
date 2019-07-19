@@ -33,3 +33,7 @@ As agreed by group this will be the redux store
   isKnown: false
 }
 ```
+
+## add profile
+```
+runs add profile function from api.js
