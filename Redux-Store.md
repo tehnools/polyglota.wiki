@@ -24,25 +24,6 @@ As agreed by group this will be the redux store
  
 ```
 
-## User DATA struct
-```
-{
-  id: 1, //int  
-  email: "test@test.com", //string
-  password: "" //string //unique (hashed)  
-}
-```
-
-## Profile DATA struct
-```
-{
-  id: 1, //int  
-  userId: 1, // int foreign
-  name: "test@test.com", //string
-  password: "" //string //unique (hashed)  
-}
-```
-
 ## Language DATA STRUCT
 ```
 {
