@@ -12,10 +12,8 @@ As agreed by group this will be the redux store
     name: "Rahul", // String
     email: "email@email.com", //String
     profileId: 99, 
-    languages: {
-      toKnow: [], // Object language
-      know: [] // Object language
-    }
+    toKnow: [], // Object language
+    know: [] // Object language
   },
   auth: "ASDFFAWEAFDSAFFFFFFFFFFFF", // BASE64 
   matches: [], // Object
