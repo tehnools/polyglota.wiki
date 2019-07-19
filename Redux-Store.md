@@ -28,6 +28,7 @@ As agreed by group this will be the redux store
   id: 1, //int  
   userId: 1, // int foreign
   name: "Japanese", // name
+  countryCode: "jp",  
   isKnown: false
 }
 ```
