@@ -97,6 +97,9 @@ RESPONSE:
 ***
 
 ### POST: .post("/users")  
+REQUEST:
+redux user object
+
 RESPONSE:  
   CODE: 201
 ```
