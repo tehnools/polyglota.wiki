@@ -6,6 +6,9 @@ These are examples that you should follow
   
 ## Login Routes 
 
+### ("/logout") Client Side
+Just delete the jwt token
+
 ### POST: .post("/login")  
 BODY:
 ```
