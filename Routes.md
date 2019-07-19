@@ -30,9 +30,9 @@ FAIL RESPONSE:
 ```
 ***
 ## User Routes 
-### GET: .get("/users") (Authenticated)  
+### GET: .get("/users/:id/pot") (Authenticated)  
 ```
-getPotentialMatches(languages){
+getPotentialMatches(userId,languages){
   forEachlanguages  
   add a where clause for each language  
   select everything except email and password
