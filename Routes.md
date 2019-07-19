@@ -78,6 +78,7 @@ where user.id matches user.Id
 join(users, matched)
   returns arrayOfUsers
 }
+DB: //todo
 ```
 ***
 
@@ -93,6 +94,8 @@ RESPONSE:
       toKnow: [],
       know:  []
   }
+DB:
+db.getUser() => db.getProfile() => db.getLanguages()
 ```
 ***
 
@@ -110,6 +113,9 @@ RESPONSE:
       toKnow: [],
       know:  []
   }
+
+DB:
+db.addUser(user) => db.addProfile(user) => db.addLanguages(user)
 ```
 ***
 
@@ -128,5 +134,7 @@ RESPONSE:
       toKnow: [],
       know:  []
   }
+DB:
+db.updateUser(user) => db.updateProfile(user) => db.addLanguages(user)
 ```
 ***
