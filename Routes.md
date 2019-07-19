@@ -31,6 +31,15 @@ FAIL RESPONSE:
 ***
 ## User Routes 
 ### GET: .get("/users") (Authenticated)  
+```
+getPotentialMatches(languages){
+  forEachlanguages  
+  add a where clause for each language  
+  select everything except email and password
+  returns arrayOfUsers
+}
+```
+
 RESPONSE:  
   CODE: 200  
 ```
@@ -40,7 +49,9 @@ RESPONSE:
     name: "",
     languages: {
       toKnow: [],
-      know:  []
+      know:  [],
+    learnerRating: 4 ,
+    teacherRating: 4
     },
  {
     id: 1,
@@ -49,10 +60,24 @@ RESPONSE:
       toKnow: [],
       know:  []
     },
+    learnerRating: 4 ,
+    teacherRating: 4
   }
   ]
 ```
 ***
+### GET: .get("/users/:id/matches") (Authenticated)  
+To get matched users
+```
+getMatches(id){
+for each matches
+where user.id matches user.Id
+join(users, matched)
+  returns arrayOfUsers
+}
+```
+***
+
 ### GET: .get("/users/:id") (Authenticated)  
 RESPONSE:  
   CODE: 200
@@ -67,7 +92,6 @@ RESPONSE:
   }
 ```
 ***
-
 
 ### POST: .post("/users")  
 RESPONSE:  
