@@ -112,3 +112,21 @@ RESPONSE:
   }
 ```
 ***
+
+### POST: .put("/users/:id")  
+REQUEST:
+redux user object (req.body)
+userId (req.params.id)
+
+RESPONSE:  
+  CODE: 201
+```
+  {
+    id: 1,
+    name: "",
+    languages: {
+      toKnow: [],
+      know:  []
+  }
+```
+***
