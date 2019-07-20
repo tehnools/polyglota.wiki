@@ -2,7 +2,7 @@
 These are examples that you should follow  
 ### prefix = "/api/v1"  
 
-### know || toKnow eg. ["Mandarin", "Japanese"]  
+### skill in lanuage eg. ["novice", "expert" ....]  
   
 ## Login Routes 
 
