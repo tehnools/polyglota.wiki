@@ -8,7 +8,7 @@ As agreed by group this will be the redux store
       message: ""}    
   },
   user: {
-    userId: 1, // Int
+    id: 1, // Int
     name: "Rahul", // String
     email: "email@email.com", //String
     profileId: 99, 
