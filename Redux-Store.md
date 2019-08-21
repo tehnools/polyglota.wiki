@@ -2,10 +2,11 @@ As agreed by group this will be the redux store
 ```
 {
   info : { 
-    pending: false,   
+    pending: true, // default true
     error: {
       code: 404,
-      message: ""}    
+      message: ""},
+    toastIsVisibile: false,
   },
   user: {
     id: 1, // Int
@@ -17,22 +18,32 @@ As agreed by group this will be the redux store
   },
   matches: [], // Object
   potMatches: [] // Object language,
-  toastIsVisibile: false
 }
- 
+```
+
+## UsersLanguages DATA STRUCT
+```
+{
+  id: 1, //int  
+  userId: 1,
+  languageId: 1
+}
 ```
 
 ## Language DATA STRUCT
 ```
 {
   id: 1, //int  
-  userId: 1, // int foreign
   name: "Japanese", // name
   countryCode: "jp",  
-  isKnown: false
 }
 ```
-
-## add profile
+## Profile DATA STRUCT
 ```
-runs add profile function from api.js
+{
+  id: 1, //int  
+  userId: 1,
+  name: "Terrible Learner"
+  description: "blahblahblah"
+}
+```
