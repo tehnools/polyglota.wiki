@@ -7,7 +7,7 @@
 1. `git pull` latest on the `development` branch.
 1. Create a new branch with the following naming: `[issue-number]-[brief-title-in-kebab-case]`,  
 e.g:
-`5-create-food-component`
+`5-create-card-component`
 
 ## When finishing a ticket
 
